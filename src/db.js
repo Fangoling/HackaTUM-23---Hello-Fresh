@@ -1,5 +1,5 @@
 const recipes = [{
-      id: '64fed0d332e9107c6db8b507',
+      id: 'harissa',
       name: 'Harissa chicken on quinoa with green olives',
       headline:
         'This dish produces 50% less CO2e from ingredients than an average HelloFresh recipe',
@@ -15,7 +15,7 @@ const recipes = [{
       protein: 38.4,
     },
     {
-      id: '64df2a75552e10127649f25f',
+      id: 'balsamiclinsen',
       name: 'Balsamic lentil salad with chicken breast',
       headline: 'Avocado and plum dressing',
       prepTime: 'PT25M',
@@ -31,7 +31,7 @@ const recipes = [{
     },
     // Meal 3
     {
-      id: '64e8611440ec4203972faf1b',
+      id: 'psalat',
       name: 'Perlencouscous-salat with red beet and parsnip chips',
       headline:
         'This dish produces 50% less CO2e from ingredients than an average HelloFresh recipe',
@@ -48,7 +48,7 @@ const recipes = [{
     },
     // Meal 4
     {
-      id: '64e8611440ec420532452345234',
+      id: 'bigmac',
       name: 'Big Mac',
       headline:
         'This dish produces 150% more CO2e from ingredients than an average HelloFresh recipe',
@@ -81,7 +81,7 @@ const recipes = [{
       protein: 18,
     },
     {
-      id: '64e8611440ec42038727af1b',
+      id: 'lennart',
       name: 'Lennarts Backfisch aus der Badewanne',
       headline:
         'This dish produces 50% less CO2e from ingredients than an average HelloFresh recipe',
@@ -97,7 +97,7 @@ const recipes = [{
       protein: 18,
     },
     {
-      id: '64e8611440ec42038727af1b',
+      id: 'fang',
       name: 'Fangs Milchreis aus Asien',
       headline:
         'This dish produces 50% less CO2e from ingredients than an average HelloFresh recipe',
@@ -113,7 +113,7 @@ const recipes = [{
       protein: 18,
     },
     {
-      id: '64e8611440ec420532452345234',
+      id: 'nils',
       name: 'Nils Studitopf',
       headline:
         'This dish produces 150% more CO2e from ingredients than an average HelloFresh recipe',
